@@ -1,0 +1,8 @@
+import matplotlib.pyplot as plt
+
+import numpy as np
+data = np.random.randn(1000)
+plt.hist(data, bins=100, alpha=0.5, label="mehr")
+plt.hist(data + 2, bins=50, alpha=0.5, label="aban")
+plt.legend()
+plt.show()
