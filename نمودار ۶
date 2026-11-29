@@ -1,0 +1,17 @@
+import numpy as np
+import matplotlib.pyplot as plt
+
+labels = ["PAC", "SHO", "PAS", "DRI", "DEF", "PHY"]
+values = [90, 40, 80, 20, 40, 45]
+
+angles = np.linspace(0, 2 * np.pi, len(labels), endpoint=False)
+angles = np.append(angles, angles[0])
+values = values + values[:1]
+
+ax = plt.subplot(polar=True)
+ax.plot(angles, values, linewidth=2)
+ax.fill(angles, values, alpha=0.3)
+ax.set_xticks(angles[:-1])
+ax.set_xticklabels(labels)
+ax.set_ylim(0, 100)
+plt.show()
