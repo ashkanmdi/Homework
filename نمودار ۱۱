@@ -1,0 +1,3 @@
+import matplotlib.pyplot as plt
+plt.pie([50, 25, 25])
+plt.show()
