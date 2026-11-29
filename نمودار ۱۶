@@ -1,0 +1,9 @@
+import matplotlib.pyplot as plt
+
+import numpy as np
+x = np.arange(3)
+plt.bar(x - 0.2, [6, 9, 8], width=0.4, label="mehr")
+plt.bar(x + 0.2, [2, 1, 3], width=0.4, label="tir")
+plt.xticks(x, ["A", "B", "C"])
+plt.legend()
+plt.show()
