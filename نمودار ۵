@@ -1,0 +1,11 @@
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-4,  5 ,15)
+y = np.linspace(-4, 5, 15)
+X, Y = np.meshgrid(x, y)
+Z = np.sin(X) + 5 * np.cos(Y)
+
+ax = plt.axes(projection="3d")
+ax.plot_wireframe(X, Y, Z)
+plt.show()
