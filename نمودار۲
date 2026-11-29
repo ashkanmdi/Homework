@@ -1,0 +1,7 @@
+import matplotlib.pyplot as plt
+
+plt.plot([1, 4, 7, 10], [10, 30, 35, 45], color="red", marker="o", linestyle="--")
+plt.title("Sales")
+plt.xlabel("Month")
+plt.ylabel("Value")
+plt.show()
