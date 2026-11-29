@@ -1,0 +1,23 @@
+import numpy as np
+import matplotlib.pyplot as plt
+
+labels = ["Speed", "Power", "Accuracy", "Stamina", "Creativity"]
+data = {
+    "A": [1, 7, 5, 9, 2],
+    "B": [2, 9, 8, 8, 5],
+}
+
+angles = np.linspace(0, 2 * np.pi, len(labels), endpoint=False).tolist()
+angles += angles[:1]
+
+fig, ax = plt.subplots(figsize=(6, 6), subplot_kw={"polar": True})
+for name, vals in data.items():
+    vals = vals + vals[:1]
+    ax.plot(angles, vals, linewidth=2, label=name)
+    ax.fill(angles, vals, alpha=0.2)
+
+ax.set_xticks(angles[:-1])
+ax.set_xticklabels(labels)
+ax.set_ylim(0, 10)
+ax.legend(loc="upper right", bbox_to_anchor=(1.2, 1.1))
+plt.show()
