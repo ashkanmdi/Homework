@@ -1,0 +1,27 @@
+import math
+
+ghermez = int(input("تعداد توپ قرمز: "))
+abi = int(input("تعداد توپ آبی: "))
+zard = int(input("تعداد توپ زرد: "))
+
+kol = ghermez + abi + zard
+
+if kol < 3:
+    print("تعداد توپ ها کافی نیست")
+
+else:
+    kol_halatha = math.comb(kol, 3)
+
+    for r in range(4):
+        for a in range(4):
+            for z in range(4):
+
+                if r + a + z == 3:
+                    if r <= ghermez and a <= abi and z <= zard:
+
+                        tedad = math.comb(ghermez, r) * math.comb(abi, a) * math.comb(zard, z)
+
+                        ehtemal = tedad / kol_halatha
+
+                        print("قرمز:", r, "آبی:", a, "زرد:", z)
+                        print("احتمال:", ehtemal * 100, "%")
