@@ -1,0 +1,17 @@
+a = int(input("a: "))
+b = int(input("b: "))
+
+x = a
+y = b
+
+while x != y:
+    if x > y:
+        x = x - y
+    else:
+        y = y - x
+
+bmm = x
+kmm = (a * b) // bmm
+
+print("BMM =", bmm)
+print("KMM =", kmm)
