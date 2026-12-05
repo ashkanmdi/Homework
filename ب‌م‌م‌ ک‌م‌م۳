@@ -1,0 +1,13 @@
+def bmm(a, b):
+    if b == 0:
+        return a
+    return bmm(b, a % b)
+
+a = int(input("a: "))
+b = int(input("b: "))
+
+x = bmm(a, b)
+y = (a * b) // x
+
+print("BMM =", x)
+print("KMM =", y)
