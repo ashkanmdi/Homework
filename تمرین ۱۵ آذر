@@ -1,0 +1,29 @@
+import turtle
+import random
+import math
+t = turtle.Turtle()
+t.speed(0)
+noghat = []
+for i in range(20):
+    z = random.randint(0, 359)
+    x = 200 * math.cos(math.radians(z))
+    y = 200 * math.sin(math.radians(z))
+    noghat.append((z, x, y))
+noghat.sort()
+for i in range(20):
+    x = noghat[i][1]
+    y = noghat[i][2]
+    t.penup()
+    t.goto(x, y)
+    t.dot(8, "blue")
+t.color("red")
+t.pensize(2)
+t.penup()
+t.goto(noghat[0][1], noghat[0][2])
+t.pendown()
+for i in range(20):
+    x = noghat[i][1]
+    y = noghat[i][2]
+    t.goto(x, y)
+t.goto(noghat[0][1], noghat[0][2])
+turtle.done()
